@@ -1,0 +1,2 @@
+// @Directive()
+export class SafeLinkDirective {}
